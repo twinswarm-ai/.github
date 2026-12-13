@@ -1,4 +1,7 @@
-# TwinSwarm
+<p align="center">
+  <img src="https://raw.githubusercontent.com/twinswarm-ai/.github/main/profile/twinswarm.png" width="112" height="112" alt="TwinSwarm logo">
+</p>
+<h1 align="center">TwinSwarm</h1>
 
 **How can a team of AI agents tell when the work is really done?**
 
